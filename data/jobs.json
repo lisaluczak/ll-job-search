@@ -1,8 +1,8 @@
 {
  "meta": {
-  "last_updated": "2026-12-02T12:17:56+00:00",
+  "last_updated": "2026-12-02T21:04:55+00:00",
   "location_label": "Seattle area",
-  "total": 5,
+  "total": 6,
   "sources": [
    {
     "name": "Adzuna (many job boards)",
@@ -21,22 +21,22 @@
    {
     "name": "Gates Foundation",
     "type": "workday",
-    "state": "ok",
-    "count": 65,
-    "message": ""
+    "state": "error",
+    "count": 0,
+    "message": "HTTPError: 429 Client Error: Too Many Requests for url: https://gatesfoundation.wd1.myworkdayjobs.com/wday/cxs/gatesfoundation/Gates/jobs"
    },
    {
     "name": "Amazon & Whole Foods",
     "type": "amazon",
     "state": "ok",
-    "count": 98,
+    "count": 99,
     "message": ""
    },
    {
     "name": "Fred Hutch",
     "type": "icims",
     "state": "ok",
-    "count": 65,
+    "count": 66,
     "message": ""
    },
    {
@@ -50,27 +50,45 @@
     "name": "King County",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 85,
+    "count": 87,
     "message": ""
    },
    {
     "name": "Washington State",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 513,
+    "count": 535,
     "message": ""
    },
    {
     "name": "City of Seattle",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 57,
+    "count": 56,
     "message": ""
    }
   ],
   "version": 1
  },
  "jobs": [
+  {
+   "id": "bd32ae246106",
+   "title": "Lead Program Supervisor for Summer Food Service Program (SFSP) - Child Nutrition Services",
+   "org": "Washington State",
+   "location": "Multiple Locations Statewide",
+   "url": "https://www.governmentjobs.com/careers/washington/jobs/5565805-0",
+   "posted": "2026-12-02T19:23:40+00:00",
+   "first_seen": "2026-12-02T21:04:55+00:00",
+   "last_seen": "2026-12-02T21:04:55+00:00",
+   "salary": "$86,613 - $101,898",
+   "category": "Other",
+   "score": 10,
+   "match": 71,
+   "senior": false,
+   "remote": false,
+   "seattle": false,
+   "source": "Washington State"
+  },
   {
    "id": "65382c7007d0",
    "title": "Registered Dietitian II",
@@ -79,7 +97,7 @@
    "url": "https://careers-fhcrc.icims.com/jobs/31517/registered-dietitian-ii/job",
    "posted": null,
    "first_seen": "2026-10-08T04:47:33+00:00",
-   "last_seen": "2026-12-02T12:17:56+00:00",
+   "last_seen": "2026-12-02T21:04:55+00:00",
    "salary": "",
    "category": "Clinical",
    "score": 8,
@@ -97,7 +115,7 @@
    "url": "https://careers-fhcrc.icims.com/jobs/31343/registered-dietitian-i/job",
    "posted": null,
    "first_seen": "2026-10-08T04:47:33+00:00",
-   "last_seen": "2026-12-02T12:17:56+00:00",
+   "last_seen": "2026-12-02T21:04:55+00:00",
    "salary": "",
    "category": "Clinical",
    "score": 8,
