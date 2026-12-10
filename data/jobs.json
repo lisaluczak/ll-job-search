@@ -1,8 +1,8 @@
 {
  "meta": {
-  "last_updated": "2026-12-09T10:46:44+00:00",
+  "last_updated": "2026-12-10T04:55:47+00:00",
   "location_label": "Seattle area",
-  "total": 7,
+  "total": 6,
   "sources": [
    {
     "name": "Adzuna (many job boards)",
@@ -29,42 +29,42 @@
     "name": "Amazon & Whole Foods",
     "type": "amazon",
     "state": "ok",
-    "count": 93,
+    "count": 90,
     "message": ""
    },
    {
     "name": "Fred Hutch",
     "type": "icims",
     "state": "ok",
-    "count": 66,
+    "count": 65,
     "message": ""
    },
    {
     "name": "UW Public Health job board",
     "type": "uw_sph_board",
-    "state": "error",
+    "state": "ok",
     "count": 0,
-    "message": "HTTPError: 500 Server Error: 500 Service unavailable (with message) for url: https://sph.washington.edu/careers/jobs"
+    "message": ""
    },
    {
     "name": "King County",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 95,
+    "count": 100,
     "message": ""
    },
    {
     "name": "Washington State",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 481,
+    "count": 491,
     "message": ""
    },
    {
     "name": "City of Seattle",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 46,
+    "count": 51,
     "message": ""
    }
   ],
@@ -79,7 +79,7 @@
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5565805-0",
    "posted": "2026-12-03T17:47:25+00:00",
    "first_seen": "2026-12-02T21:04:55+00:00",
-   "last_seen": "2026-12-09T10:46:44+00:00",
+   "last_seen": "2026-12-10T04:55:47+00:00",
    "salary": "$86,613 - $101,898",
    "category": "Other",
    "score": 10,
@@ -90,24 +90,6 @@
    "source": "Washington State"
   },
   {
-   "id": "b4cb79bdb0c3",
-   "title": "Registered Dietitian I",
-   "org": "Fred Hutch",
-   "location": "Seattle, WA",
-   "url": "https://careers-fhcrc.icims.com/jobs/31343/registered-dietitian-i/job",
-   "posted": null,
-   "first_seen": "2026-10-08T04:47:33+00:00",
-   "last_seen": "2026-12-09T10:46:44+00:00",
-   "salary": "",
-   "category": "Clinical",
-   "score": 8,
-   "match": 57,
-   "senior": false,
-   "remote": false,
-   "seattle": true,
-   "source": "Fred Hutch"
-  },
-  {
    "id": "d929243184f4",
    "title": "Project/Program Manager IV – Food Access Policy & Programs (Internal only – Special Duty)",
    "org": "King County",
@@ -115,7 +97,7 @@
    "url": "https://www.governmentjobs.com/careers/kingcounty/jobs/5567486-0",
    "posted": "2026-12-08T10:06:04+00:00",
    "first_seen": "2026-12-08T10:35:26+00:00",
-   "last_seen": "2026-12-09T10:46:44+00:00",
+   "last_seen": "2026-12-10T04:55:47+00:00",
    "salary": "",
    "category": "Public health & WIC",
    "score": 7,
@@ -169,7 +151,7 @@
    "url": "https://www.governmentjobs.com/careers/kingcounty/jobs/5554409-0",
    "posted": "2026-12-04T10:08:04+00:00",
    "first_seen": "2026-12-04T21:50:05+00:00",
-   "last_seen": "2026-12-09T10:46:44+00:00",
+   "last_seen": "2026-12-10T04:55:47+00:00",
    "salary": "",
    "category": "Public health & WIC",
    "score": 4,
