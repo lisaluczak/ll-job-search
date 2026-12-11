@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-10T13:59:22+00:00",
+  "last_updated": "2026-12-11T06:59:14+00:00",
   "location_label": "Seattle area",
   "total": 6,
   "sources": [
@@ -29,14 +29,14 @@
     "name": "Amazon & Whole Foods",
     "type": "amazon",
     "state": "ok",
-    "count": 90,
+    "count": 92,
     "message": ""
    },
    {
     "name": "Fred Hutch",
     "type": "icims",
     "state": "ok",
-    "count": 65,
+    "count": 68,
     "message": ""
    },
    {
@@ -50,21 +50,21 @@
     "name": "King County",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 98,
+    "count": 102,
     "message": ""
    },
    {
     "name": "Washington State",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 462,
+    "count": 479,
     "message": ""
    },
    {
     "name": "City of Seattle",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 51,
+    "count": 52,
     "message": ""
    }
   ],
@@ -79,7 +79,7 @@
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5565805-0",
    "posted": "2026-12-03T17:47:25+00:00",
    "first_seen": "2026-12-02T21:04:55+00:00",
-   "last_seen": "2026-12-10T13:59:22+00:00",
+   "last_seen": "2026-12-11T06:59:14+00:00",
    "salary": "$86,613 - $101,898",
    "category": "Other",
    "score": 10,
@@ -97,7 +97,7 @@
    "url": "https://www.governmentjobs.com/careers/kingcounty/jobs/5567486-0",
    "posted": "2026-12-08T10:06:04+00:00",
    "first_seen": "2026-12-08T10:35:26+00:00",
-   "last_seen": "2026-12-10T13:59:22+00:00",
+   "last_seen": "2026-12-11T06:59:14+00:00",
    "salary": "",
    "category": "Public health & WIC",
    "score": 7,
@@ -149,9 +149,9 @@
    "org": "King County",
    "location": "Chinook Building 401 5th Avenue Seattle",
    "url": "https://www.governmentjobs.com/careers/kingcounty/jobs/5554409-0",
-   "posted": "2026-12-04T10:08:04+00:00",
+   "posted": "2026-12-10T19:36:05+00:00",
    "first_seen": "2026-12-04T21:50:05+00:00",
-   "last_seen": "2026-12-10T13:59:22+00:00",
+   "last_seen": "2026-12-11T06:59:14+00:00",
    "salary": "",
    "category": "Public health & WIC",
    "score": 4,
