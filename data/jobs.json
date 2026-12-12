@@ -1,8 +1,8 @@
 {
  "meta": {
-  "last_updated": "2026-12-12T06:57:35+00:00",
+  "last_updated": "2026-12-12T14:24:44+00:00",
   "location_label": "Seattle area",
-  "total": 7,
+  "total": 4,
   "sources": [
    {
     "name": "Adzuna (many job boards)",
@@ -29,7 +29,7 @@
     "name": "Amazon & Whole Foods",
     "type": "amazon",
     "state": "ok",
-    "count": 92,
+    "count": 91,
     "message": ""
    },
    {
@@ -49,23 +49,23 @@
    {
     "name": "King County",
     "type": "neogov_rss",
-    "state": "ok",
-    "count": 113,
-    "message": ""
+    "state": "error",
+    "count": 0,
+    "message": "RuntimeError: Feed not reachable (HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/kingcounty/rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x71915c77b260>, 'Connection to www.governmentjobs.com ti"
    },
    {
     "name": "Washington State",
     "type": "neogov_rss",
-    "state": "ok",
-    "count": 482,
-    "message": ""
+    "state": "error",
+    "count": 0,
+    "message": "RuntimeError: Feed not reachable (HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/washington/rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x71915c77a9f0>, 'Connection to www.governmentjobs.com ti"
    },
    {
     "name": "City of Seattle",
     "type": "neogov_rss",
-    "state": "ok",
-    "count": 54,
-    "message": ""
+    "state": "error",
+    "count": 0,
+    "message": "RuntimeError: Feed not reachable (HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/seattle/rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x71915c810530>, 'Connection to www.governmentjobs.com timed"
    }
   ],
   "version": 1
@@ -126,42 +126,6 @@
    "source": "King County"
   },
   {
-   "id": "75b642dfebc3",
-   "title": "Program Officer, Maternal and Child Survival & Women's Health Research & Analytics",
-   "org": "Gates Foundation",
-   "location": "Seattle, WA",
-   "url": "https://gatesfoundation.wd1.myworkdayjobs.com/en-US/Gates/job/Seattle-WA/Program-Officer--Maternal-and-Child-Survival---Women-s-Health-Research---Analytics_B021878-1",
-   "posted": "2026-11-20T12:17:57+00:00",
-   "first_seen": "2026-11-23T06:58:34+00:00",
-   "last_seen": "2026-12-02T12:17:56+00:00",
-   "salary": "",
-   "category": "Global health",
-   "score": 7,
-   "match": 50,
-   "senior": false,
-   "remote": false,
-   "seattle": true,
-   "source": "Gates Foundation"
-  },
-  {
-   "id": "77bc8f34285f",
-   "title": "Senior Program Officer, Global Health Agencies and Funds, Multilateral Development Banks (11-months LTE*)",
-   "org": "Gates Foundation",
-   "location": "Seattle, WA",
-   "url": "https://gatesfoundation.wd1.myworkdayjobs.com/en-US/Gates/job/Seattle-WA/Senior-Program-Officer--Global-Health-Agencies-and-Funds--Multilateral-Development-Banks--11-months-LTE--_B021888-1",
-   "posted": "2026-11-24T12:18:00+00:00",
-   "first_seen": "2026-12-02T12:17:56+00:00",
-   "last_seen": "2026-12-02T12:17:56+00:00",
-   "salary": "",
-   "category": "Global health",
-   "score": 6,
-   "match": 43,
-   "senior": true,
-   "remote": false,
-   "seattle": true,
-   "source": "Gates Foundation"
-  },
-  {
    "id": "6f302086d75e",
    "title": "Public Health Nurse - Child Care Health Program",
    "org": "King County",
@@ -178,24 +142,6 @@
    "remote": false,
    "seattle": true,
    "source": "King County"
-  },
-  {
-   "id": "f6ee1e314a13",
-   "title": "Senior Manager, Strategy, Planning and Management , Global Health (multiple openings)",
-   "org": "Gates Foundation",
-   "location": "Seattle, WA",
-   "url": "https://gatesfoundation.wd1.myworkdayjobs.com/en-US/Gates/job/Seattle-WA/Senior-Manager--Strategy--Planning-and-Management---Global-Health--multiple-openings-_B021876-1",
-   "posted": "2026-11-17T12:17:59+00:00",
-   "first_seen": "2026-11-23T06:58:34+00:00",
-   "last_seen": "2026-12-02T12:17:56+00:00",
-   "salary": "",
-   "category": "Global health",
-   "score": 4,
-   "match": 29,
-   "senior": false,
-   "remote": false,
-   "seattle": true,
-   "source": "Gates Foundation"
   }
  ]
 }
