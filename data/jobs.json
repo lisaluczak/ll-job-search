@@ -1,8 +1,8 @@
 {
  "meta": {
-  "last_updated": "2026-12-11T14:35:05+00:00",
+  "last_updated": "2026-12-12T06:57:35+00:00",
   "location_label": "Seattle area",
-  "total": 6,
+  "total": 7,
   "sources": [
    {
     "name": "Adzuna (many job boards)",
@@ -29,7 +29,7 @@
     "name": "Amazon & Whole Foods",
     "type": "amazon",
     "state": "ok",
-    "count": 93,
+    "count": 92,
     "message": ""
    },
    {
@@ -50,27 +50,45 @@
     "name": "King County",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 104,
+    "count": 113,
     "message": ""
    },
    {
     "name": "Washington State",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 458,
+    "count": 482,
     "message": ""
    },
    {
     "name": "City of Seattle",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 52,
+    "count": 54,
     "message": ""
    }
   ],
   "version": 1
  },
  "jobs": [
+  {
+   "id": "63d73c5a0956",
+   "title": "Nutrition Assistant- North Regional WIC Program (TLT/SDA)",
+   "org": "King County",
+   "location": "Eastgate Public Health Center - 14350 SE Eastgate Way, Bellevue",
+   "url": "https://www.governmentjobs.com/careers/kingcounty/jobs/5575370-0",
+   "posted": "2026-12-11T17:21:36+00:00",
+   "first_seen": "2026-12-12T06:57:35+00:00",
+   "last_seen": "2026-12-12T06:57:35+00:00",
+   "salary": "",
+   "category": "Public health & WIC",
+   "score": 16,
+   "match": 99,
+   "senior": false,
+   "remote": false,
+   "seattle": false,
+   "source": "King County"
+  },
   {
    "id": "bd32ae246106",
    "title": "Lead Program Supervisor for Summer Food Service Program (SFSP) - Child Nutrition Services",
@@ -79,7 +97,7 @@
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5565805-0",
    "posted": "2026-12-03T17:47:25+00:00",
    "first_seen": "2026-12-02T21:04:55+00:00",
-   "last_seen": "2026-12-11T14:35:05+00:00",
+   "last_seen": "2026-12-12T06:57:35+00:00",
    "salary": "$86,613 - $101,898",
    "category": "Other",
    "score": 10,
@@ -97,7 +115,7 @@
    "url": "https://www.governmentjobs.com/careers/kingcounty/jobs/5567486-0",
    "posted": "2026-12-08T10:06:04+00:00",
    "first_seen": "2026-12-08T10:35:26+00:00",
-   "last_seen": "2026-12-11T14:35:05+00:00",
+   "last_seen": "2026-12-12T06:57:35+00:00",
    "salary": "",
    "category": "Public health & WIC",
    "score": 7,
@@ -151,7 +169,7 @@
    "url": "https://www.governmentjobs.com/careers/kingcounty/jobs/5554409-0",
    "posted": "2026-12-10T19:36:05+00:00",
    "first_seen": "2026-12-04T21:50:05+00:00",
-   "last_seen": "2026-12-11T14:35:05+00:00",
+   "last_seen": "2026-12-12T06:57:35+00:00",
    "salary": "",
    "category": "Public health & WIC",
    "score": 4,
