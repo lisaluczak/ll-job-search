@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-16T06:54:49+00:00",
+  "last_updated": "2026-12-16T11:31:39+00:00",
   "location_label": "Seattle area",
   "total": 4,
   "sources": [
@@ -50,14 +50,14 @@
     "name": "King County",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 114,
+    "count": 112,
     "message": ""
    },
    {
     "name": "Washington State",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 459,
+    "count": 424,
     "message": ""
    },
    {
@@ -79,7 +79,7 @@
    "url": "https://www.governmentjobs.com/careers/kingcounty/jobs/5575370-0",
    "posted": "2026-12-12T10:06:45+00:00",
    "first_seen": "2026-12-12T06:57:35+00:00",
-   "last_seen": "2026-12-16T06:54:49+00:00",
+   "last_seen": "2026-12-16T11:31:39+00:00",
    "salary": "",
    "category": "Public health & WIC",
    "score": 16,
@@ -97,7 +97,7 @@
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5565805-0",
    "posted": "2026-12-03T17:47:25+00:00",
    "first_seen": "2026-12-02T21:04:55+00:00",
-   "last_seen": "2026-12-16T06:54:49+00:00",
+   "last_seen": "2026-12-16T11:31:39+00:00",
    "salary": "$86,613 - $101,898",
    "category": "Other",
    "score": 10,
@@ -115,7 +115,7 @@
    "url": "https://www.governmentjobs.com/careers/kingcounty/jobs/5567486-0",
    "posted": "2026-12-08T10:06:04+00:00",
    "first_seen": "2026-12-08T10:35:26+00:00",
-   "last_seen": "2026-12-16T06:54:49+00:00",
+   "last_seen": "2026-12-16T11:31:39+00:00",
    "salary": "",
    "category": "Public health & WIC",
    "score": 7,
@@ -133,7 +133,7 @@
    "url": "https://www.governmentjobs.com/careers/kingcounty/jobs/5554409-0",
    "posted": "2026-12-10T19:36:05+00:00",
    "first_seen": "2026-12-04T21:50:05+00:00",
-   "last_seen": "2026-12-16T06:54:49+00:00",
+   "last_seen": "2026-12-16T11:31:39+00:00",
    "salary": "",
    "category": "Public health & WIC",
    "score": 4,
