@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-21T04:57:24+00:00",
+  "last_updated": "2026-12-21T21:57:27+00:00",
   "location_label": "Seattle area",
   "total": 1,
   "sources": [
@@ -21,15 +21,15 @@
    {
     "name": "Gates Foundation",
     "type": "workday",
-    "state": "ok",
-    "count": 62,
-    "message": ""
+    "state": "error",
+    "count": 0,
+    "message": "HTTPError: 429 Client Error: Too Many Requests for url: https://gatesfoundation.wd1.myworkdayjobs.com/wday/cxs/gatesfoundation/Gates/jobs"
    },
    {
     "name": "Amazon & Whole Foods",
     "type": "amazon",
     "state": "ok",
-    "count": 86,
+    "count": 87,
     "message": ""
    },
    {
@@ -50,21 +50,21 @@
     "name": "King County",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 123,
+    "count": 116,
     "message": ""
    },
    {
     "name": "Washington State",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 472,
+    "count": 469,
     "message": ""
    },
    {
     "name": "City of Seattle",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 64,
+    "count": 65,
     "message": ""
    }
   ],
@@ -79,7 +79,7 @@
    "url": "https://www.governmentjobs.com/careers/kingcounty/jobs/5575370-0",
    "posted": "2026-12-12T10:06:45+00:00",
    "first_seen": "2026-12-12T06:57:35+00:00",
-   "last_seen": "2026-12-21T04:57:24+00:00",
+   "last_seen": "2026-12-21T21:57:27+00:00",
    "salary": "",
    "category": "Public health & WIC",
    "score": 16,
