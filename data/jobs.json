@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-20T18:11:12+00:00",
+  "last_updated": "2026-12-21T04:57:24+00:00",
   "location_label": "Seattle area",
   "total": 1,
   "sources": [
@@ -21,16 +21,16 @@
    {
     "name": "Gates Foundation",
     "type": "workday",
-    "state": "error",
-    "count": 0,
-    "message": "HTTPError: 429 Client Error: Too Many Requests for url: https://gatesfoundation.wd1.myworkdayjobs.com/wday/cxs/gatesfoundation/Gates/jobs"
+    "state": "ok",
+    "count": 62,
+    "message": ""
    },
    {
     "name": "Amazon & Whole Foods",
     "type": "amazon",
-    "state": "error",
-    "count": 0,
-    "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.jobs/en/search.json?base_query=nutrition&loc_query=Seattle%2C+WA%2C+United+States&radius=24km&result_limit=100&sort=recent&offset=0"
+    "state": "ok",
+    "count": 86,
+    "message": ""
    },
    {
     "name": "Fred Hutch",
@@ -49,23 +49,23 @@
    {
     "name": "King County",
     "type": "neogov_rss",
-    "state": "error",
-    "count": 0,
-    "message": "RuntimeError: Feed not reachable (HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/kingcounty/rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7fad228437d0>, 'Connection to www.governmentjobs.com ti"
+    "state": "ok",
+    "count": 123,
+    "message": ""
    },
    {
     "name": "Washington State",
     "type": "neogov_rss",
-    "state": "error",
-    "count": 0,
-    "message": "RuntimeError: Feed not reachable (HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/washington/rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7fad2286c3e0>, 'Connection to www.governmentjobs.com ti"
+    "state": "ok",
+    "count": 472,
+    "message": ""
    },
    {
     "name": "City of Seattle",
     "type": "neogov_rss",
-    "state": "error",
-    "count": 0,
-    "message": "RuntimeError: Feed not reachable (HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/seattle/rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7fad2286cf50>, 'Connection to www.governmentjobs.com timed"
+    "state": "ok",
+    "count": 64,
+    "message": ""
    }
   ],
   "version": 1
@@ -79,7 +79,7 @@
    "url": "https://www.governmentjobs.com/careers/kingcounty/jobs/5575370-0",
    "posted": "2026-12-12T10:06:45+00:00",
    "first_seen": "2026-12-12T06:57:35+00:00",
-   "last_seen": "2026-12-19T18:08:44+00:00",
+   "last_seen": "2026-12-21T04:57:24+00:00",
    "salary": "",
    "category": "Public health & WIC",
    "score": 16,
