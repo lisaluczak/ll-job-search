@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-22T20:14:53+00:00",
+  "last_updated": "2026-12-23T05:37:21+00:00",
   "location_label": "Seattle area",
   "total": 1,
   "sources": [
@@ -29,7 +29,7 @@
     "name": "Amazon & Whole Foods",
     "type": "amazon",
     "state": "ok",
-    "count": 84,
+    "count": 83,
     "message": ""
    },
    {
@@ -49,23 +49,23 @@
    {
     "name": "King County",
     "type": "neogov_rss",
-    "state": "ok",
-    "count": 112,
-    "message": ""
+    "state": "error",
+    "count": 0,
+    "message": "RuntimeError: Feed not reachable (HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/kingcounty/rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7fdf1db99ca0>, 'Connection to www.governmentjobs.com ti"
    },
    {
     "name": "Washington State",
     "type": "neogov_rss",
-    "state": "ok",
-    "count": 465,
-    "message": ""
+    "state": "error",
+    "count": 0,
+    "message": "RuntimeError: Feed not reachable (HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/washington/rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7fdf1db9aff0>, 'Connection to www.governmentjobs.com ti"
    },
    {
     "name": "City of Seattle",
     "type": "neogov_rss",
-    "state": "ok",
-    "count": 67,
-    "message": ""
+    "state": "error",
+    "count": 0,
+    "message": "RuntimeError: Feed not reachable (HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/seattle/rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7fdf1dbb4380>, 'Connection to www.governmentjobs.com timed"
    }
   ],
   "version": 1
