@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-26T05:25:40+00:00",
+  "last_updated": "2026-12-26T18:39:33+00:00",
   "location_label": "Seattle area",
   "total": 1,
   "sources": [
@@ -29,7 +29,7 @@
     "name": "Amazon & Whole Foods",
     "type": "amazon",
     "state": "ok",
-    "count": 78,
+    "count": 77,
     "message": ""
    },
    {
@@ -57,7 +57,7 @@
     "name": "Washington State",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 477,
+    "count": 473,
     "message": ""
    },
    {
@@ -79,7 +79,7 @@
    "url": "https://www.governmentjobs.com/careers/kingcounty/jobs/5575370-0",
    "posted": "2026-12-12T10:06:45+00:00",
    "first_seen": "2026-12-12T06:57:35+00:00",
-   "last_seen": "2026-12-26T05:25:40+00:00",
+   "last_seen": "2026-12-26T18:39:33+00:00",
    "salary": "",
    "category": "Public health & WIC",
    "score": 16,
