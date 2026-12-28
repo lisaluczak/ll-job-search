@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-27T18:44:00+00:00",
+  "last_updated": "2026-12-28T05:43:49+00:00",
   "location_label": "Seattle area",
   "total": 1,
   "sources": [
@@ -51,21 +51,21 @@
     "type": "neogov_rss",
     "state": "error",
     "count": 0,
-    "message": "RuntimeError: Feed not reachable (HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/kingcounty/rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7f88aac8d070>, 'Connection to www.governmentjobs.com ti"
+    "message": "RuntimeError: Feed not reachable (HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/kingcounty/rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7f778e491400>, 'Connection to www.governmentjobs.com ti"
    },
    {
     "name": "Washington State",
     "type": "neogov_rss",
     "state": "error",
     "count": 0,
-    "message": "RuntimeError: Feed not reachable (HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/washington/rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7f88aac8cda0>, 'Connection to www.governmentjobs.com ti"
+    "message": "RuntimeError: Feed not reachable (HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/washington/rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7f778e492750>, 'Connection to www.governmentjobs.com ti"
    },
    {
     "name": "City of Seattle",
     "type": "neogov_rss",
     "state": "error",
     "count": 0,
-    "message": "RuntimeError: Feed not reachable (HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/seattle/rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7f88aac8e1b0>, 'Connection to www.governmentjobs.com timed"
+    "message": "RuntimeError: Feed not reachable (HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/seattle/rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7f778e493aa0>, 'Connection to www.governmentjobs.com timed"
    }
   ],
   "version": 1
