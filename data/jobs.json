@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-28T05:43:49+00:00",
+  "last_updated": "2026-12-28T23:40:38+00:00",
   "location_label": "Seattle area",
   "total": 1,
   "sources": [
@@ -49,23 +49,23 @@
    {
     "name": "King County",
     "type": "neogov_rss",
-    "state": "error",
-    "count": 0,
-    "message": "RuntimeError: Feed not reachable (HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/kingcounty/rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7f778e491400>, 'Connection to www.governmentjobs.com ti"
+    "state": "ok",
+    "count": 109,
+    "message": ""
    },
    {
     "name": "Washington State",
     "type": "neogov_rss",
-    "state": "error",
-    "count": 0,
-    "message": "RuntimeError: Feed not reachable (HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/washington/rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7f778e492750>, 'Connection to www.governmentjobs.com ti"
+    "state": "ok",
+    "count": 445,
+    "message": ""
    },
    {
     "name": "City of Seattle",
     "type": "neogov_rss",
-    "state": "error",
-    "count": 0,
-    "message": "RuntimeError: Feed not reachable (HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/seattle/rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7f778e493aa0>, 'Connection to www.governmentjobs.com timed"
+    "state": "ok",
+    "count": 66,
+    "message": ""
    }
   ],
   "version": 1
@@ -79,7 +79,7 @@
    "url": "https://www.governmentjobs.com/careers/kingcounty/jobs/5575370-0",
    "posted": "2026-12-12T10:06:45+00:00",
    "first_seen": "2026-12-12T06:57:35+00:00",
-   "last_seen": "2026-12-26T18:39:33+00:00",
+   "last_seen": "2026-12-28T23:40:38+00:00",
    "salary": "",
    "category": "Public health & WIC",
    "score": 16,
