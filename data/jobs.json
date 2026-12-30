@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-30T05:48:13+00:00",
+  "last_updated": "2026-12-30T20:35:01+00:00",
   "location_label": "Seattle area",
   "total": 1,
   "sources": [
@@ -50,14 +50,14 @@
     "name": "King County",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 106,
+    "count": 104,
     "message": ""
    },
    {
     "name": "Washington State",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 452,
+    "count": 446,
     "message": ""
    },
    {
@@ -79,7 +79,7 @@
    "url": "https://www.governmentjobs.com/careers/kingcounty/jobs/5575370-0",
    "posted": "2026-12-12T10:06:45+00:00",
    "first_seen": "2026-12-12T06:57:35+00:00",
-   "last_seen": "2026-12-30T05:48:13+00:00",
+   "last_seen": "2026-12-30T20:35:01+00:00",
    "salary": "",
    "category": "Public health & WIC",
    "score": 16,
