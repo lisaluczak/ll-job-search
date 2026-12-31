@@ -1,8 +1,8 @@
 {
  "meta": {
-  "last_updated": "2026-12-31T05:49:36+00:00",
+  "last_updated": "2026-12-31T20:48:18+00:00",
   "location_label": "Seattle area",
-  "total": 1,
+  "total": 0,
   "sources": [
    {
     "name": "Adzuna (many job boards)",
@@ -21,9 +21,9 @@
    {
     "name": "Gates Foundation",
     "type": "workday",
-    "state": "error",
-    "count": 0,
-    "message": "HTTPError: 429 Client Error: Too Many Requests for url: https://gatesfoundation.wd1.myworkdayjobs.com/wday/cxs/gatesfoundation/Gates/jobs"
+    "state": "ok",
+    "count": 59,
+    "message": ""
    },
    {
     "name": "Amazon & Whole Foods",
@@ -50,14 +50,14 @@
     "name": "King County",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 106,
+    "count": 98,
     "message": ""
    },
    {
     "name": "Washington State",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 455,
+    "count": 432,
     "message": ""
    },
    {
@@ -70,24 +70,5 @@
   ],
   "version": 1
  },
- "jobs": [
-  {
-   "id": "63d73c5a0956",
-   "title": "Nutrition Assistant- North Regional WIC Program (TLT/SDA)",
-   "org": "King County",
-   "location": "Eastgate Public Health Center - 14350 SE Eastgate Way, Bellevue",
-   "url": "https://www.governmentjobs.com/careers/kingcounty/jobs/5575370-0",
-   "posted": "2026-12-12T10:06:45+00:00",
-   "first_seen": "2026-12-12T06:57:35+00:00",
-   "last_seen": "2026-12-31T05:49:36+00:00",
-   "salary": "",
-   "category": "Public health & WIC",
-   "score": 16,
-   "match": 99,
-   "senior": false,
-   "remote": false,
-   "seattle": false,
-   "source": "King County"
-  }
- ]
+ "jobs": []
 }
