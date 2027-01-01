@@ -1,8 +1,8 @@
 {
  "meta": {
-  "last_updated": "2026-12-31T20:48:18+00:00",
+  "last_updated": "2027-01-01T06:12:29+00:00",
   "location_label": "Seattle area",
-  "total": 0,
+  "total": 1,
   "sources": [
    {
     "name": "Adzuna (many job boards)",
@@ -57,18 +57,37 @@
     "name": "Washington State",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 432,
+    "count": 437,
     "message": ""
    },
    {
     "name": "City of Seattle",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 60,
+    "count": 63,
     "message": ""
    }
   ],
   "version": 1
  },
- "jobs": []
+ "jobs": [
+  {
+   "id": "8739813f5eb6",
+   "title": "Administrative Program Specialist 2 - Child Nutrition Services",
+   "org": "Washington State",
+   "location": "King County - Multiple Locations",
+   "url": "https://www.governmentjobs.com/careers/washington/jobs/5594945-0",
+   "posted": "2027-01-01T02:03:01+00:00",
+   "first_seen": "2027-01-01T06:12:29+00:00",
+   "last_seen": "2027-01-01T06:12:29+00:00",
+   "salary": "$71,136 - $95,676",
+   "category": "Other",
+   "score": 10,
+   "match": 71,
+   "senior": false,
+   "remote": false,
+   "seattle": false,
+   "source": "Washington State"
+  }
+ ]
 }
