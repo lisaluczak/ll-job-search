@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2027-01-01T06:12:29+00:00",
+  "last_updated": "2027-01-01T21:10:51+00:00",
   "location_label": "Seattle area",
   "total": 1,
   "sources": [
@@ -21,9 +21,9 @@
    {
     "name": "Gates Foundation",
     "type": "workday",
-    "state": "ok",
-    "count": 59,
-    "message": ""
+    "state": "error",
+    "count": 0,
+    "message": "HTTPError: 429 Client Error: Too Many Requests for url: https://gatesfoundation.wd1.myworkdayjobs.com/wday/cxs/gatesfoundation/Gates/jobs"
    },
    {
     "name": "Amazon & Whole Foods",
@@ -50,14 +50,14 @@
     "name": "King County",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 98,
+    "count": 95,
     "message": ""
    },
    {
     "name": "Washington State",
     "type": "neogov_rss",
     "state": "ok",
-    "count": 437,
+    "count": 343,
     "message": ""
    },
    {
@@ -79,7 +79,7 @@
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5594945-0",
    "posted": "2027-01-01T02:03:01+00:00",
    "first_seen": "2027-01-01T06:12:29+00:00",
-   "last_seen": "2027-01-01T06:12:29+00:00",
+   "last_seen": "2027-01-01T21:10:51+00:00",
    "salary": "$71,136 - $95,676",
    "category": "Other",
    "score": 10,
